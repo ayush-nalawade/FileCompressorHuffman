@@ -1,0 +1,45 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem clamp(1rem, 3vw, 3rem);
+  background: linear-gradient(180deg, #0b1d2e 0%, #142f4b 50%, #0f1a28 100%);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.titleGroup h1 {
+  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+  margin-bottom: 0.25rem;
+}
+
+.titleGroup p {
+  margin: 0;
+  opacity: 0.85;
+  max-width: 40rem;
+}
+
+.meta {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
